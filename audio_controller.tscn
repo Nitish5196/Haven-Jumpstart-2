@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b7xhpn8slidpd"]
+
+[ext_resource type="Script" uid="uid://qx6dvw15xssi" path="res://audio_controller.gd" id="1_qpnks"]
+[ext_resource type="AudioStream" uid="uid://cdbyp7wsr80fb" path="res://Mario Jump - QuickSounds.com.mp3" id="1_w1gap"]
+
+[node name="AudioController" type="Node2D" unique_id=17640389]
+script = ExtResource("1_qpnks")
+
+[node name="Jump" type="AudioStreamPlayer2D" parent="." unique_id=187311857]
+stream = ExtResource("1_w1gap")
+pitch_scale = 1.67
